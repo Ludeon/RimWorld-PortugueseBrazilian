@@ -52,6 +52,10 @@
   <HatsShownOnlyOnMap>Chapéus Apenas no Mapa</HatsShownOnlyOnMap>
   <!-- EN: UI scale -->
   <UIScale>Escala da Interface</UIScale>
+  <!-- EN: Respect system display scaling -->
+  <RespectSystemScaling>Respeitar as Dimensões de Exibição do Sistema</RespectSystemScaling>
+  <!-- EN: When enabled, the UI scale is multiplied by the operating system's display scaling. Disable to apply the UI scale as-is. -->
+  <RespectSystemScaling_Tooltip>Quando ativado, a escala da interface é multiplicada pela escala de exibição do sistema operacional. Desative para aplicar a escala da interface definida.</RespectSystemScaling_Tooltip>
   <!-- EN: Keyboard configuration -->
   <KeyboardConfig>Configuração do Teclado</KeyboardConfig>
   <!-- EN: Controller configuration -->
@@ -138,6 +142,8 @@
   <TextureCompression>Compressão de Textura</TextureCompression>
   <!-- EN: Turning off texture compression will use much more video memory, but makes textures look slightly better in detailed areas. Only turn this off if you know you have lots of extra video memory.\n\nNote that using certain mods will often consume much more video memory, so you may need to turn this on if you add certain mods. -->
   <TextureCompression_Tooltip>Desativar a compactação de textura usará muito mais memória de vídeo, mas faz com que as texturas pareçam um pouco melhores em áreas detalhadas. Desative-o apenas se souber que tem muita memória de vídeo extra.\n\nObserve que o uso de certos mods geralmente consome muito mais memória de vídeo, portanto, pode ser necessário ativá-lo se adicionar certos mods.</TextureCompression_Tooltip>
+  <!-- EN: Texture compression in the Waylith engine is higher quality and always enabled. -->
+  <TextureCompressionAlwaysOn_Tooltip>A compressão de texturas na Waylith engine possui qualidade superior e está sempre ativa.</TextureCompressionAlwaysOn_Tooltip>
   <!-- EN: Smooth camera jumps -->
   <SmoothCameraJumps>Saltos Suaves de Câmera</SmoothCameraJumps>
   <!-- EN: When enabled, the camera will quickly pan when focusing on a new location. When disabled, the camera will jump instantly. -->
@@ -154,6 +160,24 @@
   <Fullscreen>Tela Cheia</Fullscreen>
   <!-- EN: Borderless fullscreen -->
   <BorderlessFullscreen>Tela Cheia Sem Borda</BorderlessFullscreen>
+  <!-- EN: Display mode -->
+  <DisplayMode>Modo de Exibição</DisplayMode>
+  <!-- EN: Windowed -->
+  <DisplayMode_Windowed>Janela</DisplayMode_Windowed>
+  <!-- EN: Exclusive fullscreen -->
+  <DisplayMode_ExclusiveFullscreen>Tela Cheia Exclusiva</DisplayMode_ExclusiveFullscreen>
+  <!-- EN: Monitor -->
+  <Monitor>Monitor</Monitor>
+  <!-- EN: Automatic -->
+  <Monitor_Automatic>Automático</Monitor_Automatic>
+  <!-- EN: Graphics card -->
+  <Gpu>Placa de Vídeo</Gpu>
+  <!-- EN: Automatic -->
+  <Gpu_Automatic>Automática</Gpu_Automatic>
+  <!-- EN: {0} (in use) -->
+  <Gpu_InUse>{0} (em uso)</Gpu_InUse>
+  <!-- EN: Changing the graphics card requires a restart. Unsaved progress will be lost.\n\nRestart now? -->
+  <GpuChangedRestart>Alterar a placa de vídeo requer um reinício do jogo. Todo o progresso não salvo será perdido.\n\nReiniciar Agora?</GpuChangedRestart>
   <!-- EN: To run RimWorld in borderless fullscreen mode:\n\n1) Open Steam\n2) Go to the "Library" tab at the top\n3) Find RimWorld on the list and right-click it\n4) Choose "Properties..."\n5) Add "-popupwindow" without quotes to "Launch options" in the "General" tab\n6) Restart game\n7) If done correctly, you won't see this window\n\nHint: Use Windows Key + Shift + Left/Right to move the window between your monitors. -->
   <BorderlessFullscreenInstructions>Para executar o RimWorld no modo de tela cheia sem borda:\n\n1) Abra a Steam\n2) Vá para a aba "Biblioteca" no topo\n3) Encontre o RimWorld na lista de jogos e clique com o botão direito\n4) Escolha "Propriedades..."\n5) Adicione "-popupwindow" sem as aspas nas "Opções de Inicialização" da aba "Geral"\n6) Reinicie o jogo\n7) Se feito corretamente, você não deverá ver essa janela\n\nDica: Use Win + Shift + Direito/Esquerdo para mover a janela entre monitores.</BorderlessFullscreenInstructions>
 

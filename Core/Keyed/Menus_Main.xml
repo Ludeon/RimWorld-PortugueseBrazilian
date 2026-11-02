@@ -43,7 +43,7 @@
   <!-- EN: Save and quit to OS -->
   <SaveAndQuitToOS>Salvar e sair do jogo</SaveAndQuitToOS>
   <!-- EN: Fiction primer -->
-  <FictionPrimer>Artigo de Ficção</FictionPrimer>
+  <FictionPrimer>História de Base</FictionPrimer>
   <!-- EN: Ludeon blog -->
   <LudeonBlog>Blogue da Ludeon</LudeonBlog>
   <!-- EN: Subreddit -->
@@ -53,7 +53,7 @@
   <!-- EN: Tynan's X -->
   <TynansX>X do Tynan</TynansX>
   <!-- EN: Tynan's design book -->
-  <TynansDesignBook>Livro de Projeto</TynansDesignBook>
+  <TynansDesignBook>Livro de Design do Tynan</TynansDesignBook>
   <!-- EN: Help translate RimWorld -->
   <HelpTranslate>Trad. do RimWorld</HelpTranslate>
   <!-- EN: Create world -->
@@ -335,7 +335,21 @@
   <!-- EN: Incompatible -->
   <Incompatible>Incompatível</Incompatible>
   <!-- EN: Tag as translation -->
-  <TagAsTranslation>Marcar como tradução</TagAsTranslation>
+  <TagAsTranslation>Marcar como Tradução</TagAsTranslation>
+  <!-- EN: Build asset pack -->
+  <UploadBuildAssetPack>Criar Pacote de Recursos</UploadBuildAssetPack>
+  <!-- EN: Packs textures and sounds into an asset pack in each load folder before uploading, to improve download and load times. Untick this to upload the mod folder as it is. -->
+  <UploadBuildAssetPackTip>Empacota texturas e sons em um pacote de recursos dentro de cada pasta de carregamento antes do envio, visando melhorar os tempos de download e carregamento. Desmarque esta opção para enviar a pasta do mod exatamente como ela está.</UploadBuildAssetPackTip>
+  <!-- EN: Don't upload source textures -->
+  <UploadSkipSourceTextures>Não Enviar Arquivos Originais</UploadSkipSourceTextures>
+  <!-- EN: Skips uploading the original image and sound files that were included in asset packs. Leave this unticked if you need compatibility with RimWorld 1.6 or earlier. -->
+  <UploadSkipSourceTexturesTip>Ignora o envio dos arquivos originais de imagem e som que estavam incluídos nos pacotes de recursos. Deixe esta opção desmarcada caso precise de compatibilidade com o RimWorld 1.6 ou versões anteriores.</UploadSkipSourceTexturesTip>
+  <!-- EN: Baking asset packs -->
+  <BakingModAssetPacks>Montar Pacote de Recursos</BakingModAssetPacks>
+  <!-- EN: Baking asset packs for {0} -->
+  <BakingModAssetPacksFor>Montando pacote de texturas para {0}</BakingModAssetPacksFor>
+  <!-- EN: Baking the asset packs for {0} failed, the mod was not uploaded: -->
+  <ModAssetPackBakeFailed>A montagem do pacote de texturas de {0} falhou. O mod não foi enviado:</ModAssetPackBakeFailed>
   <!-- EN: Too many (max {0}):  -->
   <TooMany>Tem muitos (max {0}): </TooMany>
   <!-- EN: Can be updated on Workshop, since you are the author. -->
