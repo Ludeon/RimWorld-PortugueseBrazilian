@@ -208,7 +208,213 @@
     <li>bookType->biography</li>
     <li>bookType->epic poem</li>
   -->
-  <Description_Novel.rulePack.rulesStrings>TODO</Description_Novel.rulePack.rulesStrings>
+  <Description_Novel.rulePack.rulesStrings>
+    <li>desc->Este [bookType] [writingQualityAdjective] [follows] um(a) [PersonJob] enquanto [protagHe] [storyStruggles]. [writingQualitySentence]. [maybe_date]</li>
+    <li>desc->Neste [bookType] [writingQualityAdjective], o(a) [author] [tellsAStoryOf] [storySource]. [writingQualitySentence]. [maybe_date]</li>
+    <li>follows->acompanha</li>
+    <li>follows->retrata</li>
+    <li>follows->conta a história de</li>
+    <li>follows->é escrito do ponto de vista de</li>
+    <li>protagHe->ele</li>
+    <li>protagHis->dele</li>
+    <li>protagHim->si</li>
+    <li>storyStruggles->[struggles] contra [opponent]</li>
+    <li>storyStruggles->[seeks] [seekObjective]</li>
+    <li>struggles->luta</li>
+    <li>struggles->batalha</li>
+    <li>struggles->se debate</li>
+    <li>opponent->a injustiça</li>
+    <li>opponent->o medo</li>
+    <li>opponent->um(a) [Enemy] perigoso(a)</li>
+    <li>opponent->um(a) [PersonJob] rival</li>
+    <li>opponent->a falta de sentido de [ConceptPositive]</li>
+    <li>opponent->o(a) [PersonFamily] malvado(a) [protagHis]</li>
+    <li>opponent->as normas sociais da comunidade [protagHis]</li>
+    <li>seeks->busca</li>
+    <li>seeks->vasculha o universo para encontrar</li>
+    <li>seeks->tenta encontrar</li>
+    <li>seeks->procura dentro de [protagHim] mesmo e pelo mundo afora para encontrar</li>
+    <li>seeks->procura desesperadamente</li>
+    <li>seeks->luta para encontrar</li>
+    <li>seeks->percorre as terras para achar</li>
+    <li>seeks->caça</li>
+    <li>seeks->persegue deliberadamente</li>
+    <li>seeks->faz de tudo para encontrar</li>
+    <li>seeks->persegue obstinadamente</li>
+    <li>seeks->revira cada pedra para encontrar</li>
+    <li>seeks->embarca em uma jornada para conquistar</li>
+    <li>seeks->rasga a carne [protagHis] enquanto busca</li>
+    <li>seeks->se esforça para localizar</li>
+    <li>seeks->procura diligentemente</li>
+    <li>seeks->vaga pelo mundo para encontrar</li>
+    <li>seeks->parte em uma missão para encontrar</li>
+    <li>seekObjective->um misterioso cubo dourado</li>
+    <li>seekObjective->um demônio dentro da cabeça [protagHis]</li>
+    <li>seekObjective->o(a) [Vegetable] mais saboroso(a) do universo</li>
+    <li>seekObjective->um(a) [Weapon] novo(a) e reluzente</li>
+    <li>seekObjective->o(a) [Animal] de estimação perdido(a) [protagHis]</li>
+    <li>seekObjective->peças para reconstruir um(a) [Mechanoid] destruído(a)</li>
+    <li>seekObjective->um(a) [TerrainFeature] que [protagHe] viu em um sonho</li>
+    <li>seekObjective->uma antiga paixão</li>
+    <li>seekObjective->a realização romântica</li>
+    <li>seekObjective->um rim novo para substituir o rim doente [protagHis]</li>
+    <li>seekObjective->comida em uma vasta terra devastada</li>
+    <li>seekObjective->o calor e a segurança do lar</li>
+    <li>seekObjective->o amor em um mundo cheio de ódio</li>
+    <li>seekObjective->uma receita de família perdida há muito tempo</li>
+    <li>seekObjective->um brinquedo de infância deixado para trás</li>
+    <li>seekObjective->uma herança de família roubada</li>
+    <li>seekObjective->o diário perdido de um mentor</li>
+    <li>seekObjective->um colecionável raro da série favorita [protagHis]</li>
+    <li>seekObjective->o lugar perfeito para um piquenique</li>
+    <li>seekObjective->a peça que falta em uma coleção valiosa</li>
+    <li>seekObjective->um pedido de desculpas por um erro do passado</li>
+    <li>seekObjective->um ponto final para um relacionamento antigo</li>
+    <li>seekObjective->um mapa do tesouro perdido desde a infância</li>
+    <li>seekObjective->uma lembrança significativa de um ente querido falecido</li>
+    <li>seekObjective->a receita da cura para uma doença</li>
+    <li>seekObjective->uma planta rara para um jardim particular</li>
+    <li>seekObjective->uma carta escrita, mas nunca enviada</li>
+    <li>seekObjective->uma resposta esquiva para uma questão filosófica</li>
+    <li>seekObjective->um momento de paz longe do caos</li>
+    <li>seekObjective->um velho amigo em uma nova cidade</li>
+    <li>seekObjective->a emoção de um passatempo esquecido</li>
+    <li>seekObjective->um único momento de pura felicidade</li>
+    <li>tellsAStoryOf->conta um conto sobre</li>
+    <li>tellsAStoryOf->entra em detalhes sobre</li>
+    <li>tellsAStoryOf->explora uma história sobre</li>
+    <li>tellsAStoryOf->conta uma história sobre</li>
+    <li>tellsAStoryOf->tece uma narrativa sobre</li>
+    <li>tellsAStoryOf->pinta um retrato de</li>
+    <li>tellsAStoryOf->mergulha fundo em</li>
+    <li>tellsAStoryOf->desvenda a história de</li>
+    <li>tellsAStoryOf->revela a jornada de</li>
+    <li>tellsAStoryOf->captura a essência de</li>
+    <li>tellsAStoryOf->lança luz sobre</li>
+    <li>tellsAStoryOf->entrelaça os fios de</li>
+    <li>tellsAStoryOf->retrata a experiência de</li>
+    <li>tellsAStoryOf->embarca na narrativa de</li>
+    <li>tellsAStoryOf->descreve a história de</li>
+    <li>tellsAStoryOf->toca no conto de</li>
+    <li>tellsAStoryOf->apresenta a história de</li>
+    <li>tellsAStoryOf->transmite a jornada de</li>
+    <li>tellsAStoryOf->se aprofunda na história de</li>
+    <li>tellsAStoryOf->ilumina a narrativa de</li>
+    <li>tellsAStoryOf->captura a saga de</li>
+    <li>tellsAStoryOf->pinta um retrato vívido de</li>
+    <li>tellsAStoryOf->tece a tapeçaria de</li>
+    <li>tellsAStoryOf->explora a crônica de</li>
+    <li>author->autor(a)</li>
+    <li>author->[authorTitle] [ANYPAWN_nameIndef]</li>
+    <li>author(p=2)->[authorTitle] anônimo(a)</li>
+    <li>authorTitle->autor(a)</li>
+    <li>authorTitle->escriba</li>
+    <li>authorTitle->escritor(a)</li>
+    <li>authorTitle->poeta</li>
+    <li>authorTitle->contador(a) de histórias</li>
+    <li>storySource->suas experiências pessoais</li>
+    <li>storySource->sua juventude</li>
+    <li>storySource->sua infância</li>
+    <li>storySource->sua nação</li>
+    <li>storySource->seu planeta natal</li>
+    <li>storySource->seu avô</li>
+    <li>storySource->sua avó</li>
+    <li>storySource->suas experiências na guerra</li>
+    <li>storySource->seus medos mais profundos</li>
+    <li>storySource->seus sonhos de viajar até as estrelas</li>
+    <li>storySource->seu amor por [Vegetable]s frescos(as)</li>
+    <li>storySource->seu tempo como [PersonJob]</li>
+    <li>storySource->seu(sua) [Weapon] favorito(a)</li>
+    <li>storySource->sua experiência lutando contra [Mechanoid]s</li>
+    <li>storySource->sua juventude crescendo em um(a) [Community]</li>
+    <li>storySource->seu(sua) [BodyPart] gigantesco(a)</li>
+    <li>storySource->suas memórias de um amigo perdido</li>
+    <li>storySource->sua paixão pela música</li>
+    <li>storySource->sua curiosidade sobre ruínas antigas</li>
+    <li>storySource->seu apego a uma herança de família</li>
+    <li>storySource->seu fascínio por uma figura misteriosa</li>
+    <li>storySource->seus esforços para preservar uma língua moribunda</li>
+    <li>storySource->seus sonhos de inventar algo revolucionário</li>
+    <li>storySource->sua conexão com uma criatura mítica</li>
+    <li>storySource->seu carinho por uma paisagem em particular</li>
+    <li>storySource->suas aspirações de se tornar um(a) [PersonJob] renomado(a)</li>
+    <li>storySource->suas dificuldades com a ansiedade social</li>
+    <li>storySource->seu anseio por aventuras além do horizonte</li>
+    <li>storySource->seu vínculo com um companheiro robótico</li>
+    <li>storySource->suas aventuras como pirata no passado</li>
+    <li>storySource->seus laços estreitos com uma sociedade secreta</li>
+    <li>storySource->seus anos como nômade</li>
+    <li>storySource->seu fascínio por viagens no tempo</li>
+    <li>storySource->sua ligação com um artefato lendário</li>
+    <li>writingQualityAdjective(quality==6)->notavelmente bem escrito</li>
+    <li>writingQualityAdjective(quality==5)->inteligente e perspicaz</li>
+    <li>writingQualityAdjective(quality==4)->ponderado e eloquente</li>
+    <li>writingQualityAdjective(quality==3)->bem escrito</li>
+    <li>writingQualityAdjective(quality==2)->medíocre</li>
+    <li>writingQualityAdjective(quality==1)->mal escrito</li>
+    <li>writingQualityAdjective(quality==0)->quase incoerente</li>
+    <li>writingQualitySentence(quality[greater_than]4)->É [excellentDesc][excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)->É [decentDesc][decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)->É [awfulDesc] [awfulExtra]</li>
+    <li>excellentDesc->uma história empolgante de tirar o fôlego</li>
+    <li>excellentDesc->uma exploração cuidadosa do espírito humano</li>
+    <li>excellentDesc->profundamente perspicaz sobre a complexidade do mundo</li>
+    <li>excellentDesc->bem amarrado e repleto de emoção</li>
+    <li>excellentDesc->criativo e original</li>
+    <li>excellentDesc->extremamente original e notavelmente bem construído</li>
+    <li>excellentDesc->cheio de um humor fácil de se identificar</li>
+    <li>excellentExtra->. Cada momento da história flui naturalmente para o seguinte</li>
+    <li>excellentExtra->. Prende a atenção e é muito difícil de largar</li>
+    <li>excellentExtra->. Deixa o leitor de queixo caído pelo menos três vezes</li>
+    <li>excellentExtra->. As reviravoltas são imprevisíveis, mas também parecem inevitáveis</li>
+    <li>excellentExtra->. Os personagens parecem pessoas de verdade</li>
+    <li>decentDesc->uma história razoável</li>
+    <li>decentDesc->interessante e envolvente</li>
+    <li>decentDesc->focado em uma ideia interessante</li>
+    <li>decentDesc->engraçado de vez em quando</li>
+    <li>decentDesc->cativante em alguns trechos</li>
+    <li>decentDesc->original e excêntrico</li>
+    <li>decentDesc->atraente para um certo tipo de leitor</li>
+    <li>decentExtra->, mas tem alguns furos gritantes no enredo</li>
+    <li>decentExtra->, mas muitas vezes é difícil de acompanhar</li>
+    <li>decentExtra->, mas está cheio de erros de continuidade</li>
+    <li>decentExtra->, mas carece de emoções profundas</li>
+    <li>decentExtra->, mas os personagens são batidos e caricatos</li>
+    <li>decentExtra->, mas o autor vive usando palavras de forma inadequada na tentativa de parecer inteligente</li>
+    <li>decentExtra->, mas o mundo é pouco original e sem graça</li>
+    <li>decentExtra->, mas a escrita é rebuscada demais</li>
+    <li>decentExtra->, mas muitos dos acontecimentos são desnecessários e não fazem a trama avançar</li>
+    <li>awfulDesc->muito mal escrito</li>
+    <li>awfulDesc->terrivelmente escrito</li>
+    <li>awfulDesc->difícil de ler</li>
+    <li>awfulDesc->difícil de acompanhar</li>
+    <li>awfulDesc->desprovido de visão artística</li>
+    <li>awfulDesc->cheio de furos no enredo e personagens genéricos</li>
+    <li>awfulDesc->dominado por um personagem que é claramente o próprio autor</li>
+    <li>awfulDesc->bizarro, porém nada original</li>
+    <li>awfulDesc->longo, longo demais</li>
+    <li>awfulExtra->e a escrita beira o incoerente</li>
+    <li>awfulExtra->e é extremamente difícil de acompanhar</li>
+    <li>awfulExtra->e não consegue montar uma trama coerente</li>
+    <li>awfulExtra->e carece de qualquer senso de tema ou significado</li>
+    <li>awfulExtra->e não apresenta nenhuma ideia interessante</li>
+    <li>awfulExtra->e todos os personagens são chatos</li>
+    <li>awfulExtra->e não há um protagonista identificável em momento algum</li>
+    <li>maybe_date-></li>
+    <li>maybe_date->O livro foi publicado [date_form].</li>
+    <li>maybe_date->O texto foi impresso pela primeira vez [date_form].</li>
+    <li>maybe_date->Não se sabe exatamente quando o livro foi escrito.</li>
+    <li>date_form->recentemente</li>
+    <li>date_form->há muitos séculos</li>
+    <li>date_form->em [date]</li>
+    <li>date_form->em [date_season]</li>
+    <li>bookType(p=4)->romance</li>
+    <li>bookType(p=2)->romance curto</li>
+    <li>bookType->conto</li>
+    <li>bookType->relato</li>
+    <li>bookType->relato biográfico</li>
+    <li>bookType->poema épico</li>
+  </Description_Novel.rulePack.rulesStrings>
   
   <!-- EN:
     <li>subject->[subject_primary]</li>
