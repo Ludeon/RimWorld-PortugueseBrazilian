@@ -2042,6 +2042,360 @@
     <li>warworld->Cimbria XII</li>
     <li>warworld->Barkitos</li>
   -->
-  <Description_SkillBook.rulePack.rulesStrings>TODO</Description_SkillBook.rulePack.rulesStrings>
+  <Description_SkillBook.rulePack.rulesStrings>
+    <li>subject->[subject_primary]</li>
+    <li>desc->[discussion].\n\n[anecdote]. [production].\n\n[quality_statement].</li>
+    <li>discussion->Este [textbook] oferece [useful_information] sobre [subject][detail]</li>
+    <li>discussion->Este [textbook] estabelece a autoridade do autor em [subject][detail]</li>
+    <li>discussion->Quem busca [understanding_synonym] [subject] recorre a este [textbook] [notable_adjective][detail]</li>
+    <li>discussion->Um [textbook] padronizado sobre [subject][detail]</li>
+    <li>discussion->Uma das primeiras edições do [textbook] do autor sobre [subject][detail]</li>
+    <li>detail->. O [precis_synonym] se concentra nos aspectos mais avançados do assunto</li>
+    <li>detail->. É um [precis_synonym] sucinto de um assunto complexo</li>
+    <li>detail->. O [precis_synonym] diz que, quando [ANYPAWN_label] escreveu isto, era o que havia de mais avançado na área</li>
+    <li>detail->. Uma citação na [note_location] diz: 'Verdadeiros [students] de [subject] não podem ignorar o livro de [ANYPAWN_label]'</li>
+    <li>students->estudantes</li>
+    <li>students->amantes</li>
+    <li>students->praticantes</li>
+    <li>detail->. Ele conduz o leitor pelo assunto passo a passo</li>
+    <li>detail(quality[less_than]4)->, embora o autor passe pelo assunto às pressas</li>
+    <li>detail(quality[greater_than]3)->. É um tratamento abrangente do assunto</li>
+    <li>detail->. O autor afirma em seu [precis_synonym] que existem cópias fraudulentas deste livro, mas que esta não é uma delas</li>
+    <li>detail(quality[less_than]4)->, embora talvez tenha sido um erro tentar transmitir suas ideias por meio de um diálogo imaginário</li>
+    <li>detail->. A retórica do autor no [precis_synonym] não desvia a atenção dos conceitos centrais</li>
+    <li>production->O [precis_synonym] diz que este livro foi impresso à mão em [worldname]</li>
+    <li>production->O [precis_synonym] diz que a Universidade de [worldname] o tornou leitura obrigatória</li>
+    <li>production->O [precis_synonym] diz que, embora estas anotações tenham sido feitas para uso pessoal de [ANYPAWN_label], elas foram amplamente compartilhadas</li>
+    <li>production->As partes úteis deste [textbook] estão escondidas entre os detalhes biográficos</li>
+    <li>production->Um [note] escrito à mão na [note_location] diz que a gráfica de [worldname] fechou após os Motins de [worldname], por isso estas edições posteriores são raras</li>
+    <li>production->Um [note] gravado diz que a maioria das cópias deste [textbook] se perdeu durante o Incidente de [worldname]</li>
+    <li>production->O [precis_synonym] deixa claro que leitores que conhecem as técnicas arquotecnológicas de disseminação de informação costumam evitar a série da qual este [textbook] faz parte, mas não explica por quê</li>
+    <li>production->Pela [note_location], fica claro que os prosélitos de [subject] de [worldname] gastaram uma fortuna imprimindo cópias deste livro e depois distribuindo-o amplamente</li>
+    <li>production->A [note_location] explica que as primeiras cópias deste livro foram escritas à mão por [ANYPAWN_label] em pessoa</li>
+    <li>production->A Duquesa de [worldname] patrocinou este [textbook], com a condição de que fosse distribuído gratuitamente</li>
+    <li>production->Um bilhete diz que uma assinatura dos livreiros de [coreworld] financiou a primeira edição deste [textbook]</li>
+    <li>production->No fim do livro, a editora anuncia uma série maior que aborda todos os assuntos necessários para sobreviver na borda</li>
+    <li>production->Dada a gramática desleixada, os editores talvez pudessem ter sido mais diligentes em seu trabalho editorial</li>
+    <li>quality_statement->[exterior_quality] [page_quality]</li>
+    <li>anecdote->Dada a grande diferença entre o ano de nascimento de [ANYPAWN_nameFull] e a data de publicação deste livro, é improvável que [ANYPAWN_pronoun] tenha vivido para vê-lo publicado</li>
+    <li>anecdote->Na [note_location], alguém colou uma crítica arrasadora do livro</li>
+    <li>anecdote->O [precis_synonym] indica que este livro passou pelo sistema de bibliotecas públicas de [urbworld]</li>
+    <li>anecdote->De acordo com a [note_location], [ANYPAWN_nameFull] tinha fama de dominar muitos assuntos</li>
+    <li>anecdote->De acordo com a [note_location], o povo de [worldname] ainda fala de [ANYPAWN_nameFull] e relembra seu amor por [subject]</li>
+    <li>anecdote->De acordo com a [note_location], um bizarro acidente de entrelaçamento matou o(a) autor(a), [ANYPAWN_nameFull], pouco depois da publicação</li>
+    <li>anecdote->De acordo com o [precis_synonym], [ANYPAWN_nameFull] passava os dias dando aulas na academia de [coreworld]. Este livro foi tirado de suas palestras</li>
+    <li>anecdote->De acordo com o [precis_synonym], o conhecimento de [ANYPAWN_nameFull] sobre [subject] era tão renomado que desconhecidos faziam perguntas sobre o assunto sempre que cruzavam com [ANYPAWN_pronoun] na rua</li>
+    <li>anecdote->De acordo com a [note_location], [ANYPAWN_nameFull] vivia na pobreza e vendeu os direitos desta série por uma ninharia</li>
+    <li>anecdote->De acordo com a [note_location], [ANYPAWN_nameFull] não enxergava desde o nascimento e, por isso, nunca viu o próprio livro</li>
+    <li>anecdote->De acordo com a [note_location], o primeiro rascunho do livro de [ANYPAWN_nameFull] ficou famoso por ter cinquenta páginas de divagações, que foram cortadas na segunda edição</li>
+    <li>anecdote->De acordo com a [note_location], a reputação de [ANYPAWN_nameFull] era tão ruim que [ANYPAWN_pronoun] publicou este livro sob um pseudônimo</li>
+    <li>anecdote->De acordo com a [note_location], quando criança, [ANYPAWN_nameFull] tinha tanta preguiça que os pais se desesperavam. Este livro é a prova de seu talento</li>
+    <li>anecdote->De acordo com o [precis_synonym], foi durante o quarto casamento de [ANYPAWN_nameFull] que [ANYPAWN_pronoun] concebeu um livro sobre [subject]. (Isso levou ao seu quarto divórcio)</li>
+    <li>textbook->manual básico</li>
+    <li>textbook->manual</li>
+    <li>textbook->livro didático</li>
+    <li>textbook(p=6)->livro</li>
+    <li>textbook->caderno de exercícios</li>
+    <li>textbook->livro de referência</li>
+    <li>textbook->compêndio</li>
+    <li>textbook->guia</li>
+    <li>textbook->livreto</li>
+    <li>textbook->programa de curso</li>
+    <li>textbook->livro-texto</li>
+    <li>textbook->livro de consulta</li>
+    <li>textbook->livro escolar</li>
+    <li>textbook->dicionário enciclopédico</li>
+    <li>textbook->vade-mécum</li>
+    <li>textbook->livro técnico</li>
+    <li>textbook->tratado</li>
+    <li>precis_synonym->resumo</li>
+    <li>precis_synonym->frontispício</li>
+    <li>precis_synonym->sumário</li>
+    <li>precis_synonym->prefácio</li>
+    <li>precis_synonym->esboço</li>
+    <li>precis_synonym->apanhado</li>
+    <li>note_location->capa</li>
+    <li>note_location->contracapa</li>
+    <li>note_location->orelha da frente</li>
+    <li>note_location->orelha de trás</li>
+    <li>note_location->primeira página</li>
+    <li>note_location->última página</li>
+    <li>note_location->margem</li>
+    <li>note_location->folha de rosto</li>
+    <li>note_location->nota de rodapé</li>
+    <li>note_location->nota final</li>
+    <li>note_location->biografia do autor</li>
+    <li>note_location->etiqueta de envio</li>
+    <li>note->bilhete</li>
+    <li>note->adendo</li>
+    <li>note->pós-escrito</li>
+    <li>note->posfácio</li>
+    <li>note->apêndice</li>
+    <li>note->epílogo</li>
+    <li>note->rodapé</li>
+    <li>note->comentário final</li>
+    <li>useful_information->informações úteis</li>
+    <li>useful_information->dados úteis</li>
+    <li>useful_information->fatos interessantes</li>
+    <li>useful_information->percepções valiosas</li>
+    <li>useful_information->percepções práticas</li>
+    <li>useful_information->dicas úteis</li>
+    <li>useful_information->detalhes informativos</li>
+    <li>understanding_synonym->conhecimento sobre</li>
+    <li>understanding_synonym->aperfeiçoamento em</li>
+    <li>understanding_synonym->compreensão de</li>
+    <li>understanding_synonym->erudição em</li>
+    <li>understanding_synonym->domínio de</li>
+    <li>understanding_synonym->especialização em</li>
+    <li>understanding_synonym->uma filosofia de</li>
+    <li>understanding_synonym->a ética de</li>
+    <li>notable_adjective->famoso</li>
+    <li>notable_adjective->obscuro</li>
+    <li>notable_adjective->icônico</li>
+    <li>notable_adjective->clássico</li>
+    <li>notable_adjective->comum</li>
+    <li>notable_adjective->conhecido</li>
+    <li>notable_adjective->atemporal</li>
+    <li>notable_adjective->desequilibrado</li>
+    <li>notable_adjective->harmonioso</li>
+    <li>notable_adjective->elegante</li>
+    <li>notable_adjective->simples</li>
+    <li>notable_adjective->funcional</li>
+    <li>notable_adjective->de mundo urbano</li>
+    <li>notable_adjective->de mundo brilhante</li>
+    <li>notable_adjective->primitivo</li>
+    <li>notable_adjective->decorativo</li>
+    <li>exterior_quality(quality[greater_than]4)->O exterior deste livro tem uma encadernação fina e</li>
+    <li>exterior_quality(quality[greater_than]4)->Uma obra-prima da arte da impressão, este livro brilha e</li>
+    <li>exterior_quality(quality[greater_than]4)->Sua capa de couro é áspera, mas</li>
+    <li>exterior_quality(quality[greater_than]4)->Embora a capa seja muito simples,</li>
+    <li>exterior_quality(quality[less_than]5,quality[greater_than]1)->Este livro didático já teve dias melhores, mas</li>
+    <li>exterior_quality(quality[less_than]5,quality[greater_than]1)->Apesar de ser um livro escolar de segunda mão,</li>
+    <li>exterior_quality(quality[less_than]5,quality[greater_than]1)->Este livro já teve muitos donos, mas</li>
+    <li>exterior_quality(quality[less_than]2)->A frente deste livro parece atraente, mas</li>
+    <li>exterior_quality(quality[less_than]2)->Alguém arrancou o primeiro terço do livro e</li>
+    <li>exterior_quality(quality[less_than]2)->A capa está encharcada de um líquido de cheiro forte e</li>
+    <li>exterior_quality(quality[less_than]2)->À primeira vista, não há nada de errado com o livro, mas</li>
+    <li>page_quality->as páginas [page_condition]</li>
+    <li>page_condition(quality[greater_than]4)->[page_excellent]</li>
+    <li>page_condition(quality[less_than]5,quality[greater_than]1)->[page_decent]</li>
+    <li>page_condition(quality[less_than]2)->[page_awful]</li>
+    <li>page_excellent->estão em condições incríveis, como se nunca tivessem sido tocadas</li>
+    <li>page_excellent->estão em ótimo estado</li>
+    <li>page_excellent->estão impecáveis</li>
+    <li>page_excellent->estão claras e limpas</li>
+    <li>page_excellent->estão excepcionalmente bem conservadas</li>
+    <li>page_decent->estão em condições razoáveis</li>
+    <li>page_decent->estão legíveis, embora amassadas</li>
+    <li>page_decent->estão perfeitamente legíveis</li>
+    <li>page_decent->estão razoáveis, embora um pouco riscadas</li>
+    <li>page_awful->parecem ter sido escritas em um pergaminho que se esfarela</li>
+    <li>page_awful->estão muito danificadas</li>
+    <li>page_awful->estão manchadas por uma substância escura</li>
+    <li>page_awful->estão ilegíveis</li>
+    <li>page_awful->foram anotadas com uma letra indecifrável</li>
+    <li>worldname->[glitterworld]</li>
+    <li>worldname->[urbworld]</li>
+    <li>worldname->[deadworld]</li>
+    <li>worldname->[shellworld]</li>
+    <li>worldname->[ruinworld]</li>
+    <li>worldname->[medievalworld]</li>
+    <li>worldname->[steamworld]</li>
+    <li>worldname->[midworld]</li>
+    <li>worldname->[rimworld]</li>
+    <li>worldname->[coreworld]</li>
+    <li>worldname->[toxicworld]</li>
+    <li>worldname->[glassworld]</li>
+    <li>worldname->[transcendentworld]</li>
+    <li>worldname->[indworld]</li>
+    <li>worldname->[prisonworld]</li>
+    <li>worldname->[feudalworld]</li>
+    <li>worldname->[trashworld]</li>
+    <li>worldname->[iceworld]</li>
+    <li>worldname->[dinoworld]</li>
+    <li>worldname->[warworld]</li>
+    <li>worldname->[oceanicworld]</li>
+    <li>worldname->[mineworld]</li>
+    <li>worldname->[animalworld]</li>
+    <li>worldname->[asteroid]</li>
+    <li>worldname->[animalworld]</li>
+    <li>feralworld->[animalworld]</li>
+    <li>milworld->[warworld]</li>
+    <li>animalworld->Sorne</li>
+    <li>animalworld->Rhydell</li>
+    <li>animalworld->Zoutera</li>
+    <li>animalworld->Thylacine</li>
+    <li>animalworld->Jiai</li>
+    <li>animalworld->Mundo de Steller</li>
+    <li>animalworld->Aukton</li>
+    <li>asteroid->Iwamura</li>
+    <li>asteroid->Atura</li>
+    <li>asteroid->Widdershins</li>
+    <li>asteroid->Ranomi</li>
+    <li>asteroid->Aesh 265</li>
+    <li>asteroid->Taxlos</li>
+    <li>asteroid->Aryn Sigma</li>
+    <li>coreworld->Novaroma</li>
+    <li>coreworld->Lutuni</li>
+    <li>coreworld->Zeglar</li>
+    <li>coreworld->Novaroma</li>
+    <li>coreworld->Cormora Prime</li>
+    <li>coreworld->Glossolia</li>
+    <li>coreworld->Barbaros</li>
+    <li>deadworld->Callos IX</li>
+    <li>deadworld->Haspia</li>
+    <li>deadworld->Gost IV</li>
+    <li>deadworld->Berimund</li>
+    <li>deadworld->Ardar</li>
+    <li>deadworld->Kremhild</li>
+    <li>deadworld->Melisandz</li>
+    <li>deathworld->Creticon</li>
+    <li>deathworld->Zartza</li>
+    <li>deathworld->Rayth</li>
+    <li>deathworld->Spectra</li>
+    <li>deathworld->JNovahex</li>
+    <li>deathworld->Carthago</li>
+    <li>deathworld->Grimcore</li>
+    <li>dinoworld->Oubanyen</li>
+    <li>dinoworld->Zoutera</li>
+    <li>dinoworld->Einio</li>
+    <li>dinoworld->Baryonyx</li>
+    <li>dinoworld->N'cilo</li>
+    <li>dinoworld->Venator</li>
+    <li>dinoworld->Brach</li>
+    <li>feudalworld->Aracena VI</li>
+    <li>feudalworld->Nuchadus</li>
+    <li>feudalworld->Filson</li>
+    <li>feudalworld->Fieth</li>
+    <li>feudalworld->Bloch Regis</li>
+    <li>feudalworld->Carlosphere</li>
+    <li>feudalworld->Magna Dijou</li>
+    <li>glassworld->Ceti V</li>
+    <li>glassworld->Thebes XIV</li>
+    <li>glassworld->Naga</li>
+    <li>glassworld->Merv</li>
+    <li>glassworld->Perse</li>
+    <li>glassworld->Shechem</li>
+    <li>glassworld->Yelhazor</li>
+    <li>glitterworld->Kalthas IV</li>
+    <li>glitterworld->Amen-Ti</li>
+    <li>glitterworld->Sophiamunda</li>
+    <li>glitterworld->Rogia</li>
+    <li>glitterworld->Utmaior</li>
+    <li>glitterworld->Caspian</li>
+    <li>glitterworld->Kenerella</li>
+    <li>iceworld->Yttak</li>
+    <li>iceworld->Dedchenko</li>
+    <li>iceworld->Baltoro</li>
+    <li>iceworld->Furtwale</li>
+    <li>iceworld->Jaqua</li>
+    <li>iceworld->Christensen</li>
+    <li>iceworld->Barnes</li>
+    <li>indworld->Irithir</li>
+    <li>indworld->Nova China</li>
+    <li>indworld->Hudders</li>
+    <li>indworld->Iver</li>
+    <li>indworld->Achesta</li>
+    <li>indworld->Oods</li>
+    <li>indworld->Iladelf</li>
+    <li>medievalworld->Chelis</li>
+    <li>medievalworld->Vinna</li>
+    <li>medievalworld->Cassone</li>
+    <li>medievalworld->Jork</li>
+    <li>medievalworld->Cochmar</li>
+    <li>medievalworld->Alin</li>
+    <li>medievalworld->Dubrognago</li>
+    <li>midworld->Khalderia</li>
+    <li>midworld->Elsin</li>
+    <li>midworld->Haihan</li>
+    <li>midworld->Seolure</li>
+    <li>midworld->Panga</li>
+    <li>midworld->Nova Londres CXI</li>
+    <li>midworld->San Delenda</li>
+    <li>mineworld->Xanides</li>
+    <li>mineworld->Bingham</li>
+    <li>mineworld->Saarhi</li>
+    <li>mineworld->Grasbeg</li>
+    <li>mineworld->Chuqui</li>
+    <li>mineworld->Olimpia</li>
+    <li>mineworld->Orme</li>
+    <li>oceanicworld->Wavia</li>
+    <li>oceanicworld->Wadka</li>
+    <li>oceanicworld->Gichen</li>
+    <li>oceanicworld->Porto Yam</li>
+    <li>oceanicworld->Baia</li>
+    <li>oceanicworld->Thonis</li>
+    <li>oceanicworld->Moaui</li>
+    <li>prisonworld->Yttak</li>
+    <li>prisonworld->Aldgate</li>
+    <li>prisonworld->Borren</li>
+    <li>prisonworld->Hoalo</li>
+    <li>prisonworld->Casmina</li>
+    <li>prisonworld->Porto Basil</li>
+    <li>prisonworld->Chateau D'Ouen</li>
+    <li>rimworld->Filson</li>
+    <li>rimworld->La Grand</li>
+    <li>rimworld->Dalles</li>
+    <li>rimworld->Twig Falls</li>
+    <li>rimworld->Old Boise</li>
+    <li>rimworld->Portão do Diabo</li>
+    <li>rimworld->Laramiere</li>
+    <li>ruinworld->Terra</li>
+    <li>ruinworld->Ilwaba</li>
+    <li>ruinworld->Xennoa</li>
+    <li>ruinworld->Pichu</li>
+    <li>ruinworld->Perdida</li>
+    <li>ruinworld->Hisarlik</li>
+    <li>ruinworld->Helike</li>
+    <li>shellworld->Boccocarro</li>
+    <li>shellworld->Destria</li>
+    <li>shellworld->Trophic</li>
+    <li>shellworld->Matrio</li>
+    <li>shellworld->Samen</li>
+    <li>shellworld->Xinthia</li>
+    <li>shellworld->Ferbine</li>
+    <li>steamworld->Corliss</li>
+    <li>steamworld->Borassic</li>
+    <li>steamworld->Savery II</li>
+    <li>steamworld->Heron</li>
+    <li>steamworld->Malmesburi</li>
+    <li>steamworld->Architonnerre</li>
+    <li>steamworld->Escapement</li>
+    <li>toxicworld->Scylla</li>
+    <li>toxicworld->Mauro</li>
+    <li>toxicworld->Cerospor</li>
+    <li>toxicworld->Oxy VI</li>
+    <li>toxicworld->Sangwine</li>
+    <li>toxicworld->Soleno</li>
+    <li>toxicworld->Imbatus</li>
+    <li>transcendentworld->Xaroh</li>
+    <li>transcendentworld->Immanence VI</li>
+    <li>transcendentworld->Qabba</li>
+    <li>transcendentworld->Einsof</li>
+    <li>transcendentworld->Mitvo</li>
+    <li>transcendentworld->Samydi</li>
+    <li>transcendentworld->Samsarr</li>
+    <li>trashworld->Bagua 5</li>
+    <li>trashworld->Puobell</li>
+    <li>trashworld->Deni IX</li>
+    <li>trashworld->Garbsh</li>
+    <li>trashworld->Tra'age</li>
+    <li>trashworld->Reepsyk</li>
+    <li>trashworld->Mystras</li>
+    <li>urbworld->Euterpe</li>
+    <li>urbworld->Avenna</li>
+    <li>urbworld->Essalon</li>
+    <li>urbworld->Enike</li>
+    <li>urbworld->Adocia</li>
+    <li>urbworld->N'toch</li>
+    <li>urbworld->Barca</li>
+    <li>warworld->Kemia</li>
+    <li>warworld->Vanu</li>
+    <li>warworld->Samnium</li>
+    <li>warworld->Kyrus</li>
+    <li>warworld->Punica</li>
+    <li>warworld->Cimbria XII</li>
+    <li>warworld->Barkitos</li>
+  </Description_SkillBook.rulePack.rulesStrings>
   
 </LanguageData>
