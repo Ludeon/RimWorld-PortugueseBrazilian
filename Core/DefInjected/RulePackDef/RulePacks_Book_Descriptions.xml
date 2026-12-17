@@ -1051,7 +1051,641 @@
     <li>date_form->on the [date]</li>
     <li>date_form->in [date_season]</li>
   -->
-  <Description_Schematic.rulePack.rulesStrings>TODO</Description_Schematic.rulePack.rulesStrings>
+  <Description_Schematic.rulePack.rulesStrings>
+    <li>subject->[subject_primary]</li>
+    <li>desc(p=3)->[maybe_intro][schematic_desc].</li>
+    <li>desc->[maybe_intro][schematic_desc].\n\n[maybe_medium][author_story]. [linkage][subject_consequence].</li>
+    <li>desc(p=2)->[maybe_medium][author_story]. [linkage][subject_primary_story]. [maybe_outro]</li>
+    <li>maybe_intro(p=6)-></li>
+    <li>maybe_intro->[appearance].</li>
+    <li>maybe_intro->[subject_intro].</li>
+    <li>maybe_subject_intro(p=6)-></li>
+    <li>maybe_subject_intro->[subject_intro].</li>
+    <li>maybe_medium(p=6)-></li>
+    <li>maybe_medium->[medium].</li>
+    <li>maybe_outro(p=5)-></li>
+    <li>maybe_outro->[aftermath].</li>
+    <li>maybe_outro->[dates].</li>
+    <li>maybe_outro->[appearance].</li>
+    <li>maybe_physical_adjective-></li>
+    <li>maybe_physical_adjective-> [physical_adjective]</li>
+    <li>maybe_date(p=3)-></li>
+    <li>maybe_date->[dates]</li>
+    <li>subject_intro->o [schematic_synonym] [shows_synonym_verb] um [diagram_type] [state_adjective] sobre [subject]</li>
+    <li>subject_intro->neste [schematic_synonym], o(a) [author] [shows_synonym_verb] sua [theory_synonym_adj] sobre [subject]</li>
+    <li>subject_intro->este [schematic_synonym] [physical_adjective] [contain_verb] [schematic_synonym]s focados em [subject]</li>
+    <li>subject_intro->o(a) [author] recorreu a [image_types] [notable_adjective]s para transmitir sua [theory_synonym_adj] sobre [subject]</li>
+    <li>subject_intro->este [schematic_synonym][maybe_physical_adjective] [shows_synonym_verb1] [device_synonym]s ligados a [subject_primary]</li>
+    <li>subject_intro->o [schematic_synonym] [shows_synonym_verb] um [diagram_type] [state_adjective] sobre [subject_primary] e [subject_secondary]</li>
+    <li>subject_intro->este [schematic_synonym][maybe_physical_adjective] [shows_synonym_verb1] [device_synonym]s ligados a [subject_primary] e [subject_secondary]</li>
+    <li>schematic_desc->[schematic_desc_first][schematic_desc_second]</li>
+    <li>schematic_desc_first->a tecnologia antiga aqui descrita, usada por quem está [subject_primary_gerund], é [negative_adjective] em comparação com os sistemas atuais</li>
+    <li>schematic_desc_first->isto é apenas um fragmento de um [schematic_synonym] completo para quem está [subject_primary_gerund]</li>
+    <li>schematic_desc_first->este [schematic_synonym] é [negative_adjective] em vários pontos</li>
+    <li>schematic_desc_first->o [schematic_synonym] para quem está [subject_primary_gerund] está incompleto</li>
+    <li>schematic_desc_first->quem passa o tempo [subject_primary_gerund] com estes [schematic_synonym]s se confunde com as anotações contraditórias</li>
+    <li>schematic_desc_first->fica evidente, em todo o texto, que o autor tem uma compreensão [negative_adjective] do que é passar o dia [subject_primary_gerund]</li>
+    <li>schematic_desc_first->parte do [schematic_synonym] foi arrancada</li>
+    <li>schematic_desc_first->o fogo e a fuligem estragaram o papel</li>
+    <li>schematic_desc_first->o [schematic_synonym] para quem está [subject_primary_gerund] é [negative_adjective] demais</li>
+    <li>schematic_desc_first->a [other_subject] limitada para quem está [subject_primary_gerund] comprometeu este [schematic_synonym]</li>
+    <li>schematic_desc_first->detalhes imprecisos para quem está [subject_primary_gerund] dificultam a aplicação deste [schematic_synonym]</li>
+    <li>schematic_desc_first->este [schematic_synonym] [negative_adjective] às vezes causa erros quando se está [subject_primary_gerund]</li>
+    <li>schematic_desc_first->este [schematic_synonym] para quem está [subject_primary_gerund] deixa a desejar esteticamente</li>
+    <li>schematic_desc_first->a falta de imaginação sobre como é passar o dia [subject_primary_gerund] limitou este [schematic_synonym]</li>
+    <li>schematic_desc_first->este [schematic_container] traz muitas especificações contraditórias para quem está [subject_primary_gerund]</li>
+    <li>schematic_desc_first->divergências sobre a [other_subject] deixaram ambiguidades neste [schematic_synonym] para quem está [subject_primary_gerund]</li>
+    <li>schematic_desc_first->o desenho desleixado compromete os planos meticulosos do(a) [author] para quem está [subject_primary_gerund]</li>
+    <li>schematic_desc_first->preocupações com a [other_subject] para quem está [subject_primary_gerund] limitaram este [schematic_synonym]</li>
+    <li>schematic_desc_first->este [schematic_synonym] para quem está [subject_primary_gerund] foi copiado tantas vezes que seu conteúdo ficou obscuro</li>
+    <li>schematic_desc_first->este [schematic_synonym] não estabelece nenhuma ligação real entre estar [subject_primary_gerund] e estar [subject_secondary_gerund]</li>
+    <li>schematic_desc_first->estar [subject_primary_gerund] e estar [subject_secondary_gerund] são coisas que não combinam com facilidade</li>
+    <li>schematic_desc_first->este [schematic_container] tem [schematic_synonym]s tanto para quem está [subject_primary_gerund] quanto para quem está [subject_secondary_gerund]</li>
+    <li>schematic_desc_first->este [schematic_container] tem [schematic_synonym]s tanto para quem está [subject_tertiary_gerund] quanto para quem está [subject_secondary_gerund]</li>
+    <li>schematic_desc_first->este [schematic_container] tem [schematic_synonym]s tanto para quem está [subject_primary_gerund] quanto para quem está [subject_tertiary_gerund]</li>
+    <li>schematic_desc_first->este [schematic_container] tem [schematic_synonym]s para quem está [subject_primary_gerund], [subject_secondary_gerund] e [subject_tertiary_gerund]</li>
+    <li>schematic_desc_second(quality[less_than]2)->. Isso é frustrante para quem está aprendendo o assunto</li>
+    <li>schematic_desc_second(quality[less_than]2)->, o que o torna inútil para a maioria dos propósitos</li>
+    <li>schematic_desc_second(quality[less_than]2)->, minando as lições que ele transmite</li>
+    <li>schematic_desc_second(quality[less_than]2)->. Só iniciantes vão se beneficiar de suas lições</li>
+    <li>schematic_desc_second(quality[less_than]2)->. Um esquema enganoso pode ser pior do que esquema nenhum</li>
+    <li>schematic_desc_second(quality[less_than]2)->, o que torna sua utilidade questionável</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->, mas o básico está presente</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->, mas ainda [contain_verb] dados suficientes para oferecer boas percepções</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->. Mesmo assim, isso não diminui sua utilidade para praticantes experientes</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->, embora ainda tenha algum valor para a maioria dos estudantes</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->. Iniciantes ainda vão se beneficiar de seus ensinamentos</li>
+    <li>schematic_desc_second(quality[less_than]5,quality[greater_than]1)->. Porém, só especialistas vão notar as falhas</li>
+    <li>schematic_desc_second(quality[greater_than]4)->. Ainda assim, o conteúdo é excepcional para a época</li>
+    <li>schematic_desc_second(quality[greater_than]4)->, mas transmite conceitos avançados com facilidade</li>
+    <li>schematic_desc_second(quality[greater_than]4)->, mas ainda está cheio de sabedoria para todos os aprendizes</li>
+    <li>schematic_desc_second(quality[greater_than]4)->. Apesar disso, todo estudante vai se beneficiar com a leitura, por mais experiente que seja</li>
+    <li>schematic_desc_second(quality[greater_than]4)->, mas os problemas são pequenos perto da riqueza de conhecimento que ele contém</li>
+    <li>schematic_desc_second(quality[greater_than]4)->. Porém, as lições que ele ensina são atemporais</li>
+    <li>medium->Um sistema sensorial embutido [tells_verb] aos ouvintes [schematic_origin]</li>
+    <li>medium->Enrolado lá dentro há um maço de papéis pessoais que [tells_verb] [schematic_origin]</li>
+    <li>medium->Um adesivo [tells_verb], de forma resumida, [schematic_origin]</li>
+    <li>medium->Um panfleto informativo incluído [tells_verb] [schematic_origin]</li>
+    <li>medium->Uma pilha de folhas soltas de pergaminho [tells_verb] [schematic_origin]</li>
+    <li>medium->Uma segunda folha de papel [tells_verb] [schematic_origin]</li>
+    <li>medium->Um conjunto de tábuas de pedra gravadas [tells_verb] [schematic_origin]</li>
+    <li>medium->Um [schematic_container] de plastaço traz gravada [schematic_origin]</li>
+    <li>medium->Cai um bilhete rabiscado, que [tells_verb] [schematic_origin]</li>
+    <li>medium->O verso do documento [tells_verb] mais sobre [schematic_origin]</li>
+    <li>medium->Uma gravação começa a tocar e [tells_verb] [schematic_origin]</li>
+    <li>medium->[schematic_origin] seria uma questão de especulação, se não fossem as notas no documento</li>
+    <li>medium(p=4)->[schematic_origin] já é conhecida, mas também consta nas notas do documento</li>
+    <li>medium->Um diário anexado conta [schematic_origin]</li>
+    <li>medium->Um mecanismo arcaico [tells_verb] [schematic_origin]</li>
+    <li>medium->Um mecanoide em miniatura ganha vida com um zumbido, contando [schematic_origin]</li>
+    <li>tells_verb->conta</li>
+    <li>tells_verb->transmite</li>
+    <li>tells_verb->narra</li>
+    <li>tells_verb->relata</li>
+    <li>schematic_origin->a história [notable_adjective] da criação do esquema</li>
+    <li>schematic_origin->a forma como o autor chegou a criar o esquema</li>
+    <li>schematic_origin->a vida [notable_adjective] do autor do esquema</li>
+    <li>schematic_origin->uma história sobre a criação deste esquema</li>
+    <li>schematic_origin->a origem [notable_adjective] deste diagrama</li>
+    <li>schematic_origin->uma história [notable_adjective] sobre a vida do autor</li>
+    <li>schematic_origin->uma história não confirmada sobre por que esta obra [notable_adjective] veio parar na borda e quem a escreveu</li>
+    <li>author_story->[author_storyname][author_intent]</li>
+    <li>author_story->[author_storyname][learning_story]</li>
+    <li>author_story->[author_storyname][calltoadventure]</li>
+    <li>author_storyname(p=3)->[ANYPAWN_nameFull]</li>
+    <li>author_storyname->o(a) [authorTitle] anônimo(a)</li>
+    <li>author_intent-> tinha sede de conhecimento sobre [subject] desde jovem e questionava todos em sua cidade natal</li>
+    <li>author_intent-> sonhava em renovar [subject], liderando uma revolução científica em Kuhn[worldname]</li>
+    <li>author_intent-> fez de [subject] o trabalho de sua vida</li>
+    <li>author_intent-> compartilhou suas opiniões sobre [subject] em um livro [physical_adjective], escrito[written_when]</li>
+    <li>author_intent-> não conhecia vocação mais nobre do que o estudo de [subject] e criou este esquema[written_when]</li>
+    <li>author_intent-> descobriu por acaso os segredos de [subject] no escritório [physical_adjective] da mãe</li>
+    <li>author_intent-> esteve gravemente doente na infância, mas usou o tempo para estudar [subject]</li>
+    <li>author_intent-> queria que o mundo soubesse sobre [subject] e,[written_when], criou este esquema</li>
+    <li>author_intent-> precisava que a galáxia soubesse sobre [subject]</li>
+    <li>author_intent-> passou a amar [subject] por causa de uma série de livros infantis</li>
+    <li>author_intent-> nunca gostou de estudar [subject], mas não teve escolha</li>
+    <li>author_intent-> sentia que [subject] era sua vocação</li>
+    <li>learning_story-> viajou por toda parte em busca de sabedoria sobre [subject]</li>
+    <li>learning_story-> viveu o mesmo dia todos os dias, trabalhando com [subject] nas cidades cíclicas de [midworld]</li>
+    <li>learning_story-> cresceu em uma escola de favela focada em [subject] em [urbworld]</li>
+    <li>learning_story-> formou-se com honras em [subject] pela Academia de [worldname]</li>
+    <li>learning_story-> aprendeu [subject] por conta própria no mundo selvagem de [animalworld]</li>
+    <li>learning_story-> descobriu um tesouro de esquemas perdidos sobre [subject] nas ruínas de [ruinworld]</li>
+    <li>learning_story-> atravessou as ruas enegrecidas de [steamworld], perseguindo [subject] em meio à chuva de fuligem</li>
+    <li>learning_story-> de alguma forma sobreviveu aos pântanos tóxicos de [toxicworld], onde corriam boatos sobre especialistas em [subject]</li>
+    <li>learning_story-> vasculhou os subúrbios derretidos do mundo vitrificado de [glassworld] em busca de conhecimento sobre [subject]</li>
+    <li>learning_story-> orbitou a esfera transcendente de [transcendentworld], aprendendo sobre [subject] ao interceptar o tráfego de comunicações</li>
+    <li>learning_story-> desceu com as mulas às profundezas de [mineworld], ouvindo velhos mineiros contarem histórias sobre [subject] e aprendendo seus segredos</li>
+    <li>learning_story-> foi especialista em [subject] em regime de servidão no mundo principal de [coreworld]</li>
+    <li>learning_story-> comandava as fábricas do mundo industrial de [indworld], entregando-se ao amor por [subject] enquanto os operários trabalhavam como escravos</li>
+    <li>learning_story-> aprendeu sobre [subject] durante o cárcere na Cidade-Cela V, em [prisonworld], sempre alegando inocência</li>
+    <li>learning_story-> montou este esquema de [subject] nos montes-colmeia do mundo-lixão [trashworld], juntando fragmentos descartados por cidadãos ociosos de mundos brilhantes</li>
+    <li>learning_story-> criou apatóvoros clonados em [dinoworld] e trocou a carne deles por conhecimento sobre [subject]</li>
+    <li>learning_story-> viveu nos rasga-céus de [urbworld], onde o conhecimento sobre [subject] era comum</li>
+    <li>learning_story-> cresceu nas terras mortas periféricas de [ruinworld], aprendendo [subject] para sobreviver</li>
+    <li>calltoadventure-> sentia que sua vida estava estagnada. Então, um dia, [ANYPAWN_pronoun] encontrou [subject]</li>
+    <li>calltoadventure-> recebeu a missão de fundar por conta própria uma nova colônia focada em [subject]</li>
+    <li>calltoadventure-> perdeu o irmão mais velho e passou a ser quem entende de [subject] na família</li>
+    <li>calltoadventure-> soube de uma colônia abandonada de mundo brilhante que se dedicava a [subject]</li>
+    <li>calltoadventure-> estava em um cruzeiro solar quando ele foi capturado por piratas de [feudalworld]. Por ser especialista em [subject], o resgate cobrado foi altíssimo</li>
+    <li>calltoadventure-> teve a nave desviada da rota até o mundo morto de [deadworld], onde [ANYPAWN_pronoun] aprendeu sobre [subject]</li>
+    <li>calltoadventure-> descobriu um arquivo de dados sobre [subject] em um mecanoide quebrado e aprendeu com ele</li>
+    <li>calltoadventure-> seguiu um cavaterra até a toca, onde o bicho lhe ensinou sobre [subject]</li>
+    <li>calltoadventure-> cresceu em um clã yttakin apaixonado por [subject] em [iceworld]</li>
+    <li>calltoadventure-> nasceu das mãos de clonadores sanguófagos e encontrou prazer em [subject]</li>
+    <li>calltoadventure-> cresceu em [warworld] e fugiu em uma cápsula de carga roubada. Durante meses, sua única leitura foi um manual de [subject]</li>
+    <li>calltoadventure-> passou a vida subindo pelas camadas do mundo-concha [shellworld], perseguindo um mecanoide de [subject] com defeito</li>
+    <li>calltoadventure-> escapou da servidão nos vilarejos de [medievalworld] escondendo-se na nave de um mercador especialista em [subject]</li>
+    <li>calltoadventure-> viajou até a borda e voltou, aprendendo sobre [subject] em [rimworld]</li>
+    <li>calltoadventure-> navegou pelos mares de [oceanicworld], alegando ter aprendido os segredos de [subject] com os próprios oceanos vivos</li>
+    <li>calltoadventure-> vasculhava destroços em gravidade zero no cinturão de asteroides de [worldname] e encontrou os segredos de [subject] em [asteroid] A3 ou em [asteroid] 7DD</li>
+    <li>written_when-> na noite anterior à sua execução</li>
+    <li>written_when-> em seus primeiros anos</li>
+    <li>written_when-> durante o Período Azul de [worldname]</li>
+    <li>written_when-> como parte de sua tese de pós-doutorado</li>
+    <li>written_when-> em suas andanças pela borda</li>
+    <li>written_when-> nas instalações de clonagem de ur-[worldname]</li>
+    <li>written_when-> como etapa final da cerimônia [notable_adjective] ka'[worldname]</li>
+    <li>written_when-> sem compromisso, no verso de um pedaço de carta dos pais</li>
+    <li>written_when-> muitos anos depois de ter concebido a ideia</li>
+    <li>written_when-> na velhice</li>
+    <li>written_when-> à noite, no tempo roubado do sono</li>
+    <li>written_when-> quando não estava cuidando dos filhos</li>
+    <li>written_when-> às pressas, a caminho do front</li>
+    <li>written_when-> com calma, enquanto saboreava bebidas geladas na varanda</li>
+    <li>written_when-> ainda jovem, trabalhando por conta própria enquanto os colegas brincavam</li>
+    <li>subject_consequence(p=18)->[subject_primary_story]</li>
+    <li>subject_consequence->[digression]</li>
+    <li>digression->Em certo momento, a história desvia para uma discussão confusa sobre [digression_subject]</li>
+    <li>digression->A narrativa do esquema se perde aqui, divagando sobre [digression_subject]</li>
+    <li>digression->o(a) [author] inseriu aqui uma nota de rodapé sobre [digression_subject]</li>
+    <li>digression->Não está claro por que a história se volta para [digression_subject]</li>
+    <li>digression->Surpreendentemente, o esquema [contain_verb] informações sobre [digression_subject]</li>
+    <li>digression->A seção sobre [digression_subject] é irrelevante</li>
+    <li>digression_subject->amor e guerra</li>
+    <li>digression_subject->distinções políticas intermináveis e cada vez mais insignificantes</li>
+    <li>digression_subject->as tendências culinárias dos mundos brilhantes</li>
+    <li>digression_subject->os mercados de moda de [animalworld] e [urbworld]</li>
+    <li>digression_subject->fofocas maliciosas sobre o uso generalizado de intensificadores de amor</li>
+    <li>digression_subject->as disposições militares da frota de [glitterworld] um século antes</li>
+    <li>digression_subject->as misteriosas relações dos mundos principais com buracos negros supermassivos</li>
+    <li>digression_subject->o mundo morto de [deadworld] e os boatos sobre seu destino</li>
+    <li>digression_subject->as variantes de espécies do planeta dos dinossauros [dinoworld]</li>
+    <li>digression_subject->sua experiência com o feudalismo em [feudalworld]</li>
+    <li>digression_subject->a ausência de micróbios nas cidades caídas de [glassworld]</li>
+    <li>digression_subject->a vida curta dos miseráveis de [indworld]</li>
+    <li>digression_subject->as adaptações dos catadores de alta-ruína nos mundos urbanos do pós-guerra de [worldname]</li>
+    <li>digression_subject->o escambo de neutroamina nos ricos rasga-céus de [coreworld]</li>
+    <li>aftermath->As páginas não contam mais nada da história do(a) [author]</li>
+    <li>aftermath->Um(a) [note] com outra caligrafia diz que a última notícia do(a) [author] é que seguia rumo a [deathworld]</li>
+    <li>aftermath->Algumas páginas foram arrancadas aqui</li>
+    <li>aftermath->As folhas estão salpicadas de manchas marrons</li>
+    <li>aftermath->Apesar de suas aventuras, [ANYPAWN_pronoun] conseguiu criar este esquema</li>
+    <li>aftermath->[ANYPAWN_pronoun] dedicou seus últimos anos a este esquema</li>
+    <li>aftermath->Mais tarde, [ANYPAWN_pronoun] encontrou paz neste trabalho. [subject_chat]</li>
+    <li>aftermath->Sua história termina aqui, com uma descrição técnica de seu trabalho em [worldname]. [subject_chat]</li>
+    <li>subject_chat->o trabalho do(a) [author] comprova sua autoridade em [subject]</li>
+    <li>subject_chat->Poucos contestam as conclusões deste documento sobre [subject]</li>
+    <li>subject_chat->Este documento será uma inspiração para qualquer pessoa interessada em [subject]</li>
+    <li>subject_chat->Embora os diagramas estejam desbotados, as lições do(a) [author] sobre [subject] são valiosas</li>
+    <li>authorTitle->autor(a)</li>
+    <li>authorTitle->escriba</li>
+    <li>authorTitle->escritor(a)</li>
+    <li>linkage->isso serviu de inspiração e [ANYPAWN_pronoun]</li>
+    <li>linkage->isso foi útil mais tarde, quando [ANYPAWN_pronoun]</li>
+    <li>linkage->usando esse conhecimento, [ANYPAWN_pronoun]</li>
+    <li>linkage->[ANYPAWN_pronoun] achou isso útil quando [ANYPAWN_pronoun]</li>
+    <li>linkage->foi por isso que [ANYPAWN_pronoun]</li>
+    <li>linkage->em [worldname], [ANYPAWN_pronoun] usou seu conhecimento e</li>
+    <li>linkage->para dominá-lo, [ANYPAWN_pronoun] viajou até [worldname], onde [ANYPAWN_pronoun]</li>
+    <li>notable_adjective->famosa</li>
+    <li>notable_adjective->obscura</li>
+    <li>notable_adjective->icônica</li>
+    <li>notable_adjective->clássica</li>
+    <li>notable_adjective->corriqueira</li>
+    <li>notable_adjective->conhecida</li>
+    <li>negative_adjective->rudimentar</li>
+    <li>negative_adjective->simplista</li>
+    <li>negative_adjective->elementar</li>
+    <li>negative_adjective->medíocre</li>
+    <li>negative_adjective->inconsistente</li>
+    <li>negative_adjective->deficiente</li>
+    <li>appearance(p=3)->[phys_desc]</li>
+    <li>appearance->[nonphys_desc]</li>
+    <li>phys_desc(quality[less_than]5,quality[greater_than]1)->[physical_yet_statement]</li>
+    <li>phys_desc(quality[less_than]4)->[negative_physical_statement1]</li>
+    <li>phys_desc(quality[greater_than]3)->[positive_physical_statement1]</li>
+    <li>phys_desc(p=2)->[physical_yet_statement]</li>
+    <li>phys_desc(quality[less_than]3)->este documento [badsmells] [stink]</li>
+    <li>phys_desc(quality[greater_than]4)->este documento [smells] [scent]</li>
+    <li>nonphys_desc->[otherwordly_nonphys_desc]</li>
+    <li>nonphys_desc->[technical_nonphys_desc]</li>
+    <li>nonphys_desc->[academic_nonphys_desc]</li>
+    <li>physical_yet_statement(quality[less_than]5,quality[greater_than]1)->[negative_physical_statement1], mas [positive_physical_statement2]</li>
+    <li>physical_yet_statement(quality[less_than]5,quality[greater_than]1)->[positive_physical_statement1], mas [negative_physical_statement2]</li>
+    <li>physical_yet_statement(quality[greater_than]4)->[positive_physical_statement1] e [positive_physical_statement2]</li>
+    <li>physical_yet_statement(quality[less_than]2)->[negative_physical_statement1]. Além disso, [negative_physical_statement2]</li>
+    <li>negative_physical_statement->[negative_physical_statement1]</li>
+    <li>negative_physical_statement->[negative_physical_statement2]</li>
+    <li>negative_physical_statement1->rasgos irregulares danificam a capa de couro de bezerro</li>
+    <li>negative_physical_statement1->um dos alunos do(a) [author] assinou a folha de rosto</li>
+    <li>negative_physical_statement1->um icor de gosto azedo o recobre</li>
+    <li>negative_physical_statement2->a capa apodrecida gruda nas mãos de quem lê</li>
+    <li>negative_physical_statement2->larvas fizeram morada sob as folhas, e moscas saem voando quando o livro é aberto</li>
+    <li>negative_physical_statement2->as páginas parecem ter sido escritas em um pergaminho que se esfarela</li>
+    <li>negative_physical_statement2->as páginas estão encharcadas de tinta vermelha</li>
+    <li>positive_physical_statement->[positive_physical_statement1]</li>
+    <li>positive_physical_statement->[positive_physical_statement2]</li>
+    <li>positive_physical_statement1->por dentro, as páginas estão impecáveis</li>
+    <li>positive_physical_statement1->as páginas são feitas de um derivado fino de plastaço</li>
+    <li>positive_physical_statement1->cada página é feita de uma estrutura flexível semelhante a diamante</li>
+    <li>positive_physical_statement1->é morno ao toque</li>
+    <li>positive_physical_statement2->traz o selo de qualidade de uma respeitada editora do mundo principal: Esquemas [coreworld]</li>
+    <li>positive_physical_statement2->as bordas das páginas ainda não foram cortadas</li>
+    <li>positive_physical_statement2->plásticos semipreciosos reluzem em sua superfície</li>
+    <li>otherwordly_nonphys_desc->ao segurar o esquema do(a) [author], o cômodo parece girar</li>
+    <li>otherwordly_nonphys_desc->só de olhar para o esquema, a cabeça de quem lê começa a doer</li>
+    <li>otherwordly_nonphys_desc->ao olhar para o esquema, as runas parecem se mover no canto do olho de quem lê</li>
+    <li>otherwordly_nonphys_desc->sussurros tomam conta da área ao redor do esquema do(a) [author]</li>
+    <li>otherwordly_nonphys_desc->o esquema do(a) [author] carrega a marca psíquica de algo impossivelmente antigo</li>
+    <li>technical_nonphys_desc->a complexidade do esquema está além do leitor comum</li>
+    <li>technical_nonphys_desc->a notação é incomum, tirada de um dialeto diabrete extinto</li>
+    <li>technical_nonphys_desc->fios atravessam as páginas do esquema, embora o dispositivo esteja quase inoperante</li>
+    <li>technical_nonphys_desc->o mesmo mecanismo é explicado pelo(a) [author] em três idiomas diferentes</li>
+    <li>academic_nonphys_desc->este esquema é dedicado a um tutor gênio que inspirou o(a) [author]</li>
+    <li>academic_nonphys_desc->este documento traz o brasão da instituição que patrocinou o(a) [author]</li>
+    <li>badsmells->cheira fortemente a</li>
+    <li>badsmells->tem o fedor de</li>
+    <li>badsmells->cheira levemente a</li>
+    <li>badsmells->fede a</li>
+    <li>badsmells->exala um fedor de</li>
+    <li>stink->gosma de cadáver</li>
+    <li>stink->enxofre e ovo podre</li>
+    <li>stink->morte lenta e antiga</li>
+    <li>stink->algo parecido com suor de yttakin</li>
+    <li>stink->hálito de toxicador</li>
+    <li>stink->vestiário de hussardos</li>
+    <li>smells->tem um perfume inebriante de</li>
+    <li>smells->tem um odor de</li>
+    <li>smells->tem um perfume de</li>
+    <li>smells->tem um aroma de</li>
+    <li>scent->mofo, como o fundo de um barril de uva</li>
+    <li>scent->feromônios de alto companheiro</li>
+    <li>scent->olíbano</li>
+    <li>scent->sândalo</li>
+    <li>scent->suco doce de ratabum</li>
+    <li>scent->especiaria de mundo brilhante</li>
+    <li>scent->sementes gauranlenas frescas</li>
+    <li>conjunction->e</li>
+    <li>conjunction->mas</li>
+    <li>conjunction->porém</li>
+    <li>conjunction->embora</li>
+    <li>conjunction->além disso,</li>
+    <li>conjunction->. Além disso,</li>
+    <li>author(p=4)->autor(a)</li>
+    <li>author(p=4)->escritor(a)</li>
+    <li>author->inventor(a)</li>
+    <li>author->criador(a)</li>
+    <li>author(p=2)->desenvolvedor(a)</li>
+    <li>author(p=4)->projetista</li>
+    <li>author->engenheiro(a)</li>
+    <li>author->artífice</li>
+    <li>author->cientista</li>
+    <li>author->especialista</li>
+    <li>author->técnico(a)</li>
+    <li>author->perito(a)</li>
+    <li>author->artesão(ã)</li>
+    <li>anAuthorDesc(p=2)->um(a)</li>
+    <li>anAuthorDesc->um(a) jovem</li>
+    <li>anAuthorDesc->um(a) velho(a)</li>
+    <li>anAuthorDesc->um(a) aterrorizado(a)</li>
+    <li>anAuthorDesc->um(a) pesaroso(a)</li>
+    <li>anAuthorDesc->um(a) idoso(a)</li>
+    <li>anAuthorDesc->um(a) sábio(a)</li>
+    <li>anAuthorDesc->um(a) teimoso(a)</li>
+    <li>anAuthorDesc->um(a) tolo(a)</li>
+    <li>anAuthorDesc->um(a) inocente</li>
+    <li>anAuthorDesc->um(a) perturbado(a)</li>
+    <li>anAuthorDesc->um(a) sobrenatural</li>
+    <li>anAuthorDesc->um(a) escandaloso(a)</li>
+    <li>anAuthorDesc->um(a) arquetípico(a)</li>
+    <li>anAuthorDesc->um(a) entediante</li>
+    <li>anAuthorDesc->um(a) enlouquecido(a)</li>
+    <li>anAuthorDesc->um(a) imoral</li>
+    <li>anAuthorDesc->um(a) moral</li>
+    <li>anAuthorDesc->um(a) amoral</li>
+    <li>anAuthorDesc->um(a) sombrio(a)</li>
+    <li>worldname->[glitterworld]</li>
+    <li>worldname->[urbworld]</li>
+    <li>worldname->[deadworld]</li>
+    <li>worldname->[shellworld]</li>
+    <li>worldname->[ruinworld]</li>
+    <li>worldname->[medievalworld]</li>
+    <li>worldname->[steamworld]</li>
+    <li>worldname->[midworld]</li>
+    <li>worldname->[rimworld]</li>
+    <li>worldname->[coreworld]</li>
+    <li>worldname->[toxicworld]</li>
+    <li>worldname->[glassworld]</li>
+    <li>worldname->[transcendentworld]</li>
+    <li>worldname->[indworld]</li>
+    <li>worldname->[prisonworld]</li>
+    <li>worldname->[feudalworld]</li>
+    <li>worldname->[trashworld]</li>
+    <li>worldname->[iceworld]</li>
+    <li>worldname->[dinoworld]</li>
+    <li>worldname->[warworld]</li>
+    <li>worldname->[oceanicworld]</li>
+    <li>worldname->[mineworld]</li>
+    <li>worldname->[animalworld]</li>
+    <li>worldname->[asteroid]</li>
+    <li>worldname->[animalworld]</li>
+    <li>feralworld->[animalworld]</li>
+    <li>milworld->[warworld]</li>
+    <li>animalworld->Sorne</li>
+    <li>animalworld->Rhydell</li>
+    <li>animalworld->Zoutera</li>
+    <li>animalworld->Thylacine</li>
+    <li>animalworld->Jiai</li>
+    <li>animalworld->Mundo de Steller</li>
+    <li>animalworld->Aukton</li>
+    <li>asteroid->Iwamura</li>
+    <li>asteroid->Atura</li>
+    <li>asteroid->Widdershins</li>
+    <li>asteroid->Ranomi</li>
+    <li>asteroid->Aesh 265</li>
+    <li>asteroid->Taxlos</li>
+    <li>asteroid->Aryn Sigma</li>
+    <li>coreworld->Novaroma</li>
+    <li>coreworld->Lutuni</li>
+    <li>coreworld->Zeglar</li>
+    <li>coreworld->Novaroma</li>
+    <li>coreworld->Cormora Prime</li>
+    <li>coreworld->Glossolia</li>
+    <li>coreworld->Barbaros</li>
+    <li>deadworld->Callos IX</li>
+    <li>deadworld->Haspia</li>
+    <li>deadworld->Gost IV</li>
+    <li>deadworld->Berimund</li>
+    <li>deadworld->Ardar</li>
+    <li>deadworld->Kremhild</li>
+    <li>deadworld->Melisandz</li>
+    <li>deathworld->Creticon</li>
+    <li>deathworld->Zartza</li>
+    <li>deathworld->Rayth</li>
+    <li>deathworld->Spectra</li>
+    <li>deathworld->JNovahex</li>
+    <li>deathworld->Carthago</li>
+    <li>deathworld->Grimcore</li>
+    <li>dinoworld->Oubanyen</li>
+    <li>dinoworld->Zoutera</li>
+    <li>dinoworld->Einio</li>
+    <li>dinoworld->Baryonyx</li>
+    <li>dinoworld->N'cilo</li>
+    <li>dinoworld->Venator</li>
+    <li>dinoworld->Brach</li>
+    <li>feudalworld->Aracena VI</li>
+    <li>feudalworld->Nuchadus</li>
+    <li>feudalworld->Filson</li>
+    <li>feudalworld->Fieth</li>
+    <li>feudalworld->Bloch Regis</li>
+    <li>feudalworld->Carlosphere</li>
+    <li>feudalworld->Magna Dijou</li>
+    <li>glassworld->Ceti V</li>
+    <li>glassworld->Thebes XIV</li>
+    <li>glassworld->Naga</li>
+    <li>glassworld->Merv</li>
+    <li>glassworld->Perse</li>
+    <li>glassworld->Shechem</li>
+    <li>glassworld->Yelhazor</li>
+    <li>glitterworld->Kalthas IV</li>
+    <li>glitterworld->Amen-Ti</li>
+    <li>glitterworld->Sophiamunda</li>
+    <li>glitterworld->Rogia</li>
+    <li>glitterworld->Utmaior</li>
+    <li>glitterworld->Caspian</li>
+    <li>glitterworld->Kenerella</li>
+    <li>iceworld->Yttak</li>
+    <li>iceworld->Dedchenko</li>
+    <li>iceworld->Baltoro</li>
+    <li>iceworld->Furtwale</li>
+    <li>iceworld->Jaqua</li>
+    <li>iceworld->Christensen</li>
+    <li>iceworld->Barnes</li>
+    <li>indworld->Irithir</li>
+    <li>indworld->Nova China</li>
+    <li>indworld->Hudders</li>
+    <li>indworld->Iver</li>
+    <li>indworld->Achesta</li>
+    <li>indworld->Oods</li>
+    <li>indworld->Iladelf</li>
+    <li>medievalworld->Chelis</li>
+    <li>medievalworld->Vinna</li>
+    <li>medievalworld->Cassone</li>
+    <li>medievalworld->Jork</li>
+    <li>medievalworld->Cochmar</li>
+    <li>medievalworld->Alin</li>
+    <li>medievalworld->Dubrognago</li>
+    <li>midworld->Khalderia</li>
+    <li>midworld->Elsin</li>
+    <li>midworld->Haihan</li>
+    <li>midworld->Seolure</li>
+    <li>midworld->Panga</li>
+    <li>midworld->Nova Londres CXI</li>
+    <li>midworld->San Delenda</li>
+    <li>mineworld->Xanides</li>
+    <li>mineworld->Bingham</li>
+    <li>mineworld->Saarhi</li>
+    <li>mineworld->Grasbeg</li>
+    <li>mineworld->Chuqui</li>
+    <li>mineworld->Olimpia</li>
+    <li>mineworld->Orme</li>
+    <li>oceanicworld->Wavia</li>
+    <li>oceanicworld->Wadka</li>
+    <li>oceanicworld->Gichen</li>
+    <li>oceanicworld->Porto Yam</li>
+    <li>oceanicworld->Baia</li>
+    <li>oceanicworld->Thonis</li>
+    <li>oceanicworld->Moaui</li>
+    <li>prisonworld->Yttak</li>
+    <li>prisonworld->Aldgate</li>
+    <li>prisonworld->Borren</li>
+    <li>prisonworld->Hoalo</li>
+    <li>prisonworld->Casmina</li>
+    <li>prisonworld->Porto Basil</li>
+    <li>prisonworld->Chateau D'Ouen</li>
+    <li>rimworld->Filson</li>
+    <li>rimworld->La Grand</li>
+    <li>rimworld->Dalles</li>
+    <li>rimworld->Twig Falls</li>
+    <li>rimworld->Old Boise</li>
+    <li>rimworld->Portão do Diabo</li>
+    <li>rimworld->Laramiere</li>
+    <li>ruinworld->Terra</li>
+    <li>ruinworld->Ilwaba</li>
+    <li>ruinworld->Xennoa</li>
+    <li>ruinworld->Pichu</li>
+    <li>ruinworld->Perdida</li>
+    <li>ruinworld->Hisarlik</li>
+    <li>ruinworld->Helike</li>
+    <li>shellworld->Boccocarro</li>
+    <li>shellworld->Destria</li>
+    <li>shellworld->Trophic</li>
+    <li>shellworld->Matrio</li>
+    <li>shellworld->Samen</li>
+    <li>shellworld->Xinthia</li>
+    <li>shellworld->Ferbine</li>
+    <li>steamworld->Corliss</li>
+    <li>steamworld->Borassic</li>
+    <li>steamworld->Savery II</li>
+    <li>steamworld->Heron</li>
+    <li>steamworld->Malmesburi</li>
+    <li>steamworld->Architonnerre</li>
+    <li>steamworld->Escapement</li>
+    <li>toxicworld->Scylla</li>
+    <li>toxicworld->Mauro</li>
+    <li>toxicworld->Cerospor</li>
+    <li>toxicworld->Oxy VI</li>
+    <li>toxicworld->Sangwine</li>
+    <li>toxicworld->Soleno</li>
+    <li>toxicworld->Imbatus</li>
+    <li>transcendentworld->Xaroh</li>
+    <li>transcendentworld->Immanence VI</li>
+    <li>transcendentworld->Qabba</li>
+    <li>transcendentworld->Einsof</li>
+    <li>transcendentworld->Mitvo</li>
+    <li>transcendentworld->Samydi</li>
+    <li>transcendentworld->Samsarr</li>
+    <li>trashworld->Bagua 5</li>
+    <li>trashworld->Puobell</li>
+    <li>trashworld->Deni IX</li>
+    <li>trashworld->Garbsh</li>
+    <li>trashworld->Tra'age</li>
+    <li>trashworld->Reepsyk</li>
+    <li>trashworld->Mystras</li>
+    <li>urbworld->Euterpe</li>
+    <li>urbworld->Avenna</li>
+    <li>urbworld->Essalon</li>
+    <li>urbworld->Enike</li>
+    <li>urbworld->Adocia</li>
+    <li>urbworld->N'toch</li>
+    <li>urbworld->Barca</li>
+    <li>warworld->Kemia</li>
+    <li>warworld->Vanu</li>
+    <li>warworld->Samnium</li>
+    <li>warworld->Kyrus</li>
+    <li>warworld->Punica</li>
+    <li>warworld->Cimbria XII</li>
+    <li>warworld->Barkitos</li>
+    <li>schematic_container->manual</li>
+    <li>schematic_container->compêndio</li>
+    <li>schematic_container->fichário</li>
+    <li>schematic_container->classificador</li>
+    <li>schematic_container->livreto</li>
+    <li>schematic_container->invólucro</li>
+    <li>schematic_container->porta-documentos</li>
+    <li>schematic_container->maço</li>
+    <li>schematic_container->dossiê</li>
+    <li>schematic_container->pacote</li>
+    <li>schematic_container->estojo</li>
+    <li>schematic_container->recipiente</li>
+    <li>physical_adjective->encardido</li>
+    <li>physical_adjective->minúsculo</li>
+    <li>physical_adjective->áspero</li>
+    <li>physical_adjective->enorme</li>
+    <li>physical_adjective->elegante</li>
+    <li>physical_adjective->simples</li>
+    <li>physical_adjective->novo</li>
+    <li>physical_adjective->delicado</li>
+    <li>physical_adjective->antigo</li>
+    <li>physical_adjective->abandonado</li>
+    <li>physical_adjective->danificado</li>
+    <li>physical_adjective->desgastado</li>
+    <li>physical_adjective->empenado</li>
+    <li>physical_adjective->arcaico</li>
+    <li>physical_adjective->engordurado</li>
+    <li>physical_adjective->morno</li>
+    <li>physical_adjective->disforme</li>
+    <li>physical_adjective->de madeira</li>
+    <li>physical_adjective->espinhoso</li>
+    <li>physical_adjective->chamuscado</li>
+    <li>physical_adjective->liso</li>
+    <li>physical_adjective->rústico</li>
+    <li>physical_adjective->funcional</li>
+    <li>physical_adjective->obsoleto</li>
+    <li>physical_adjective->intrigante</li>
+    <li>physical_adjective->precioso</li>
+    <li>shows_synonym_verb->[shows_synonym_verb1]</li>
+    <li>shows_synonym_verb->[shows_synonym_verb2]</li>
+    <li>shows_synonym_verb1->retrata</li>
+    <li>shows_synonym_verb1->representa</li>
+    <li>shows_synonym_verb1->apresenta</li>
+    <li>shows_synonym_verb1->exibe</li>
+    <li>shows_synonym_verb1->mostra</li>
+    <li>shows_synonym_verb2->expõe</li>
+    <li>shows_synonym_verb2->esboça</li>
+    <li>shows_synonym_verb2->descreve</li>
+    <li>contain_verb->contém</li>
+    <li>contain_verb->guarda</li>
+    <li>contain_verb->traz</li>
+    <li>contain_verb->armazena</li>
+    <li>contain_verb->encerra</li>
+    <li>schematic_synonym->esquema</li>
+    <li>schematic_synonym->diagrama</li>
+    <li>schematic_synonym->projeto</li>
+    <li>schematic_synonym->desenho</li>
+    <li>schematic_synonym->protótipo</li>
+    <li>schematic_synonym->detalhamento</li>
+    <li>schematic_synonym->roteiro</li>
+    <li>state_adjective->preliminar</li>
+    <li>state_adjective->finalizado</li>
+    <li>state_adjective->em andamento</li>
+    <li>state_adjective->completo</li>
+    <li>diagram_type->desenho</li>
+    <li>diagram_type->retrato</li>
+    <li>diagram_type->diagrama</li>
+    <li>diagram_type->projeto</li>
+    <li>diagram_type->infográfico</li>
+    <li>diagram_type->esquema</li>
+    <li>diagram_type->corte</li>
+    <li>diagram_type->gráfico</li>
+    <li>diagram_type->quadro</li>
+    <li>theory_synonym_adj->teoria</li>
+    <li>theory_synonym_adj->concepção</li>
+    <li>theory_synonym_adj->noção</li>
+    <li>theory_synonym_adj->hipótese</li>
+    <li>theory_synonym_adj->ideia</li>
+    <li>device_synonym->mecanismo</li>
+    <li>device_synonym->dispositivo</li>
+    <li>device_synonym->artifício</li>
+    <li>device_synonym->invento</li>
+    <li>device_synonym->aparelho</li>
+    <li>device_synonym->engenho</li>
+    <li>device_synonym->apetrecho</li>
+    <li>device_synonym->acessório</li>
+    <li>device_synonym->módulo</li>
+    <li>image_types->fotografias</li>
+    <li>image_types->ilustrações</li>
+    <li>image_types->gravuras</li>
+    <li>image_types->aquarelas</li>
+    <li>image_types->plantas</li>
+    <li>image_types->pranchas de esboço</li>
+    <li>image_types->tirinhas</li>
+    <li>other_subject->infraestrutura</li>
+    <li>other_subject->equipe</li>
+    <li>other_subject->comunicação</li>
+    <li>other_subject->abrangência</li>
+    <li>other_subject->verba</li>
+    <li>other_subject->disponibilidade de recursos</li>
+    <li>dates->O esquema foi publicado [date_form]</li>
+    <li>dates->O esquema foi impresso pela primeira vez [date_form]</li>
+    <li>dates->Não se sabe exatamente quando o esquema foi criado</li>
+    <li>date_form->recentemente</li>
+    <li>date_form->há muitos séculos</li>
+    <li>date_form->em [date]</li>
+    <li>date_form->em [date_season]</li>
+  </Description_Schematic.rulePack.rulesStrings>
   
   <!-- EN:
     <li>subject->[subject_primary]</li>
